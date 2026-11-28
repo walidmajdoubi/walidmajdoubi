@@ -9,14 +9,18 @@
 
 - ☁️ I design and automate **secure, resilient and cost-optimized cloud infrastructures** on AWS.
 
+- 📜 Certifications: **AWS Solutions Architect – Associate** · **HashiCorp Terraform Associate** · **AWS Cloud Practitioner**
+
 - 🏆 I recently earned the **AWS Certified Solutions Architect – Associate** certification (November 2026) → [verify my badge](https://www.credly.com/badges/3e1913c3-a0dd-4982-aed7-52ff15518f24)
 
-- 🎓 I completed the **3-month DevOps Bootcamp at [Eazytraining](https://eazytraining.fr)** with Dirane Willy TAFEN, where I learned to design, build and secure a complete CI/CD chain:
+- 🎓 I completed the **DevOps Bootcamp at [Eazytraining](https://eazytraining.fr)** with Dirane Willy TAFEN, where I learned to design, build and secure a complete CI/CD chain:
   - 🐳 **Docker** & **GitLab CI**: containerization and continuous integration pipelines
   - 🔧 **Jenkins** & **Terraform**: CI/CD automation and Infrastructure as Code
   - ⚙️ **Ansible** & **Kubernetes**: configuration management and container orchestration
 
-- 📜 Certifications: **AWS Solutions Architect – Associate** · **HashiCorp Terraform Associate** · **AWS Cloud Practitioner**
+- 💻 I completed the **Full-Stack Web Developer Bootcamp at [Le Wagon](https://www.lewagon.com)** (2023), an intensive coding bootcamp:
+  - 🛠️ **HTML, CSS, Bootstrap, JavaScript ES6, SQL, Git/GitHub, Heroku** and **Ruby on Rails**
+  - 🚀 Built two full-stack apps in team: **Rent-a-tool** and **Foodies**
 
 - 🔭 Next goal: keep going deeper into AWS and DevOps (Professional & Specialty certifications).
 
@@ -26,7 +30,7 @@
 
 - 📫 How to reach me: **walid.majdoubi@hotmail.fr**
 
-- ⚡ Fun fact: **my nickname at school was "MajdouFunny"**
+- ⚡ Fun fact: **my nickname at school was "MajdouFunny"**, because debugging is always better with a good laugh 😄
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
