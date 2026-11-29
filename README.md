@@ -3,13 +3,15 @@
 
 <p align="center">
   <a href="https://www.credly.com/badges/3e1913c3-a0dd-4982-aed7-52ff15518f24"><img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Solutions Architect Associate"/></a>
-  <img src="https://img.shields.io/badge/HashiCorp-Terraform%20Associate-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform Associate"/>
-  <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Cloud Practitioner"/>
+  <a href="https://www.credly.com/badges/4270741f-cc0f-4edb-839b-4849705ed8fb"><img src="https://img.shields.io/badge/HashiCorp-Terraform%20Associate-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform Associate"/></a>
+  <a href="https://www.credly.com/badges/a65f5dc9-db8f-4e73-86e8-f881ab31b603"><img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS Cloud Practitioner"/></a>
+  <a href="https://www.credly.com/badges/8d0fa8f1-f538-480a-a27a-2343d903037b"><img src="https://img.shields.io/badge/GitHub-Foundations-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Foundations"/></a>
+  <a href="https://www.credly.com/badges/268dad4a-5785-41aa-934f-e57dc84eb5de"><img src="https://img.shields.io/badge/Scrum-Foundation%20Professional-0A66C2?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Scrum Foundation Professional Certification"/></a>
 </p>
 
 - ☁️ I design and automate **secure, resilient and cost-optimized cloud infrastructures** on AWS.
 
-- 📜 Certifications: **AWS Solutions Architect – Associate** · **HashiCorp Terraform Associate** · **AWS Cloud Practitioner**
+- 📜 Certifications: [**AWS Solutions Architect – Associate**](https://www.credly.com/badges/3e1913c3-a0dd-4982-aed7-52ff15518f24) · [**HashiCorp Terraform Associate**](https://www.credly.com/badges/4270741f-cc0f-4edb-839b-4849705ed8fb) · [**AWS Cloud Practitioner**](https://www.credly.com/badges/a65f5dc9-db8f-4e73-86e8-f881ab31b603) · [**GitHub Foundations**](https://www.credly.com/badges/8d0fa8f1-f538-480a-a27a-2343d903037b) · [**Scrum Foundation Professional (SFPC)**](https://www.credly.com/badges/268dad4a-5785-41aa-934f-e57dc84eb5de)
 
 - 🏆 I recently earned the **AWS Certified Solutions Architect – Associate** certification (November 2026) → [verify my badge](https://www.credly.com/badges/3e1913c3-a0dd-4982-aed7-52ff15518f24)
 
@@ -39,7 +41,7 @@
 
 <h3 align="left">Cloud & DevOps:</h3>
 <p align="left">
-<a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/></a>
+<a href="https://aws.amazon.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg" alt="aws" width="40" height="40"/></a>
 <a href="https://www.terraform.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="terraform" width="40" height="40"/></a>
 <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/></a>
 <a href="https://kubernetes.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="40" height="40"/></a>
